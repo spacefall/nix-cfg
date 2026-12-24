@@ -17,6 +17,11 @@
       # If you want to use JACK applications, uncomment this
       # jack.enable = true;
     };
+    ghostty = {
+      enable = true;
+      enableBashIntegration = true;
+      enableFishIntegration = true;
+    };
     # Enable the GNOME Desktop Environment.
     displayManager.gdm.enable = true;
     desktopManager.gnome.enable = true;
