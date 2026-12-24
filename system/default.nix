@@ -4,11 +4,21 @@
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
-  # Enable flakes and new-cli
-  nix.settings.experimental-features = [
-    "nix-command"
-    "flakes"
-  ];
+  # Auto gc
+  nix.gc = {
+    automatic = true;
+    dates = "weekly";
+    options = "--delete-older-than 30d";
+  };
+
+  # Enable flakes, new-cli and auto optimization
+  nix.settings = {
+    auto-optimise-store = true;
+    experimental-features = [
+      "nix-command"
+      "flakes"
+    ];
+  };
 
   environment = {
     # Use micro as default
