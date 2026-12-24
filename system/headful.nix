@@ -17,11 +17,6 @@
       # If you want to use JACK applications, uncomment this
       # jack.enable = true;
     };
-    ghostty = {
-      enable = true;
-      enableBashIntegration = true;
-      enableFishIntegration = true;
-    };
     # Enable the GNOME Desktop Environment.
     displayManager.gdm.enable = true;
     desktopManager.gnome.enable = true;
@@ -31,9 +26,8 @@
     };
   };
 
-  # GNOME "core-apps", some are disabled because of replacements or unused
-  environment.gnome = {
-    excludePackages = with pkgs; [
+  # GNOME "core-apps", some are disabled because of replacements or unusd
+  environment.gnome.excludePackages = with pkgs; [
       # baobab
       # decibels
       epiphany
@@ -61,5 +55,4 @@
       gnome-tour
       gnome-user-docs
     ];
-  };
 }

@@ -29,14 +29,17 @@
       };
     };
     starship.enable = true;
+    ghostty = {
+      enable = true;
+      enableBashIntegration = true;
+      enableFishIntegration = true;
+      settings = {
+        command = "direct:fish";
+      };
+    };
     bash = {
       enable = true;
       enableCompletion = true;
-      # interactiveShellInit = ''
-      #   if ! [ "$TERM" = "dumb" ] && [ -z "$BASH_EXECUTION_STRING" ]; then
-      #     exec nu
-      #   fi
-      # '';
     };
   };
 
