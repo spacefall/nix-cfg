@@ -24,6 +24,14 @@
     ];
   };
 
+  # Enable fish
+  programs.fish = {
+    enable = true;
+    interactiveShellInit = ''
+      set fish_greeting # Disable greeting
+    '';
+  };
+
   # Enable networking
   networking.networkmanager.enable = true;
 
