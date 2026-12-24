@@ -13,12 +13,6 @@
   # Define your hostname.
   networking.hostName = "tophat";
 
-  # Remove after setting up home-manager
-  environment.systemPackages = with pkgs; [
-    nixd
-    nil
-  ];
-
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
