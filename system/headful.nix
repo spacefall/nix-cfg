@@ -4,6 +4,16 @@
   # Related to sound
   security.rtkit.enable = true;
 
+  # Adwaita theme for Qt
+  environment.systemPackages = with pkgs; [
+    # Themes the app titlebars
+    qadwaitadecorations
+    qadwaitadecorations-qt6
+    # Themes the apps
+    qgnomeplatform
+    qgnomeplatform-qt6
+  ];
+
   services = {
     # Enable CUPS to print documents.
     printing.enable = true;

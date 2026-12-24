@@ -17,9 +17,16 @@
     usbutils # lsusb
     nil
     nixd
+    gnomeExtensions.blur-my-shell
+    gnomeExtensions.just-perfection
   ];
 
-  # basic configuration of git, please change to your own
+  # Dark theme
+  dconf = {
+    enable = true;
+    settings."org/gnome/desktop/interface".color-scheme = "prefer-dark";
+  };
+
   programs = {
     git = {
       enable = true;
