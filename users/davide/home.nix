@@ -2,8 +2,7 @@
 
 {
   imports = [
-    #inputs.zen-browser.homeModules.beta # beta, twilight, or twilight-official
-    inputs.helium-browser.homeModules.default
+    inputs.zen-browser.homeModules.beta # beta, twilight, or twilight-official
     ../../system/gnome-user.nix
   ];
 
@@ -27,7 +26,7 @@
       enable = true;
       enableCompletion = true;
     };
-    helium-browser = {
+    zen-browser = {
       enable = true;
       setAsDefaultBrowser = true;
     };
