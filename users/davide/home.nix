@@ -21,10 +21,20 @@
     gnomeExtensions.just-perfection
   ];
 
-  # Dark theme
   dconf = {
     enable = true;
-    settings."org/gnome/desktop/interface".color-scheme = "prefer-dark";
+    settings = {
+      # Dark theme
+      "org/gnome/desktop/interface".color-scheme = "prefer-dark";
+      "org/gnome/shell" = {
+        always-show-log-out = true;
+        # Enable extensions
+        enabled-extensions = with pkgs.gnomeExtensions; [
+          blur-my-shell.extensionUuid
+          just-perfection.extensionUuid
+        ];
+      };
+    };
   };
 
   programs = {
