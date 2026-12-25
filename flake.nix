@@ -13,8 +13,6 @@
       nixosConfigurations.tophat = nixpkgs.lib.nixosSystem {
         modules = [
           ./hosts/tophat
-          ./system
-          ./system/wifi.nix
           ./system/headful.nix
           ./users/davide
 

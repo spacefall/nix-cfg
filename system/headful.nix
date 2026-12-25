@@ -1,6 +1,7 @@
 { pkgs, ... }:
 
 {
+  imports = [ ./common.nix ];
   # Related to sound
   security.rtkit.enable = true;
 
