@@ -20,7 +20,6 @@ in
         enabled-extensions = lib.forEach extensions (x: x.extensionUuid);
       };
       "com/raggesilver/BlackBox" = {
-        custom-shell-command = "fish";
         easy-copy-paste = true;
         fill-tabs = true;
         remember-window-size = true;
