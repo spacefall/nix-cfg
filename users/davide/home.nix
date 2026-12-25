@@ -10,17 +10,6 @@
   # Packages that should be installed to the user profile.
   home.packages = with pkgs; [
     fastfetch
-    # lz4
-    # zip
-    # xz
-    # unzip
-    # iotop # io monitoring
-    # iftop # network monitoring
-    # sysstat
-    lm_sensors # for `sensors` command
-    # ethtool
-    pciutils # lspci
-    usbutils # lsusb
     nil
     nixd
   ];
@@ -34,14 +23,6 @@
       };
     };
     starship.enable = true;
-    ghostty = {
-      enable = true;
-      enableBashIntegration = true;
-      enableFishIntegration = true;
-      settings = {
-        command = "direct:fish";
-      };
-    };
     bash = {
       enable = true;
       enableCompletion = true;
