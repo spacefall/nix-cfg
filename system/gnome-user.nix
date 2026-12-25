@@ -25,7 +25,7 @@ in
         fill-tabs = true;
         remember-window-size = true;
         use-custom-command = true;
-        working-folder-mode = 1;
+        working-directory-mode = 1;
       };
     };
   };
