@@ -2,8 +2,10 @@
 let
   extensions = with pkgs.gnomeExtensions; [
     blur-my-shell
-    just-perfection
+    dash-to-dock
     caffeine
+    better-tray-icons
+    kiwi-is-not-apple
   ];
 in
 {
