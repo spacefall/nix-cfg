@@ -4,6 +4,7 @@
   imports = [
     #inputs.zen-browser.homeModules.beta # beta, twilight, or twilight-official
     inputs.helium-browser.homeModules.default
+    ../../system/gnome-user.nix
   ];
 
   # Packages that should be installed to the user profile.
