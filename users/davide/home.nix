@@ -1,6 +1,11 @@
-{ pkgs, ... }:
+{ inputs, pkgs, ... }:
 
 {
+  imports = [
+    #inputs.zen-browser.homeModules.beta # beta, twilight, or twilight-official
+    inputs.helium-browser.homeModules.default
+  ];
+
   # Packages that should be installed to the user profile.
   home.packages = with pkgs; [
     fastfetch
@@ -39,6 +44,10 @@
     bash = {
       enable = true;
       enableCompletion = true;
+    };
+    helium-browser = {
+      enable = true;
+      setAsDefaultBrowser = true;
     };
   };
 
