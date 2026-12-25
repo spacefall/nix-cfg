@@ -17,25 +17,7 @@
     usbutils # lsusb
     nil
     nixd
-    gnomeExtensions.blur-my-shell
-    gnomeExtensions.just-perfection
   ];
-
-  dconf = {
-    enable = true;
-    settings = {
-      # Dark theme
-      "org/gnome/desktop/interface".color-scheme = "prefer-dark";
-      "org/gnome/shell" = {
-        always-show-log-out = true;
-        # Enable extensions
-        enabled-extensions = with pkgs.gnomeExtensions; [
-          blur-my-shell.extensionUuid
-          just-perfection.extensionUuid
-        ];
-      };
-    };
-  };
 
   programs = {
     git = {

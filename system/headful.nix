@@ -27,42 +27,9 @@
       # If you want to use JACK applications, uncomment this
       # jack.enable = true;
     };
-    # Enable the GNOME Desktop Environment.
-    displayManager.gdm.enable = true;
-    desktopManager.gnome.enable = true;
-    gnome = {
-      core-developer-tools.enable = false;
-      games.enable = false;
-    };
-  };
 
-  # GNOME "core-apps", some are disabled because of replacements or unusd
-  environment.gnome.excludePackages = with pkgs; [
-    # baobab
-    # decibels
-    epiphany
-    # gnome-calculator
-    # gnome-calendar
-    # gnome-characters
-    # gnome-clocks
-    # gnome-connections
-    gnome-console
-    # gnome-contacts
-    # gnome-font-viewer
-    # gnome-logs
-    # gnome-maps
-    gnome-music
-    # gnome-system-monitor
-    # gnome-text-editor
-    # gnome-weather
-    # loupe
-    # nautilus
-    # papers
-    # showtime
-    simple-scan
-    snapshot
-    yelp
-    gnome-tour
-    gnome-user-docs
-  ];
+    # Enable the COSMIC Desktop Environment.
+    displayManager.cosmic-greeter.enable = true;
+    desktopManager.cosmic.enable = true;
+  };
 }
